@@ -105,3 +105,18 @@ footer.site a:hover{color:var(--ink)}
 .doc h3{margin:18px 0 4px}
 .doc p{color:var(--muted);margin:6px 0}
 [hidden]{display:none!important}
+
+/* Support page */
+.support-hero{text-align:center;padding:44px 20px 20px;background:radial-gradient(ellipse at 50% 0,rgba(255,122,61,.25),transparent 70%)}
+.support-hero h1{margin:0 0 8px;font-size:clamp(1.8rem,4vw,2.4rem);font-weight:900}
+.support-hero p{color:var(--muted);margin:0 auto;max-width:560px}
+.mailcard{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,rgba(255,122,61,.16),rgba(255,195,77,.08));border:1px solid rgba(255,195,77,.35);border-radius:var(--radius);padding:22px;margin:24px 0}
+.mailcard b{font-size:1.1rem}
+.mailcard p{margin:4px 0 0;color:var(--muted);font-size:.92rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:16px 18px;font-weight:800;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent2);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0;padding:0 18px 16px;color:var(--muted)}
+.faq h2{font-size:1.2rem;margin:26px 0 12px}
