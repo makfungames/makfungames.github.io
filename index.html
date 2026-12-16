@@ -1,33 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Makfun Games</title>
-<meta name="description" content="Makfun Games makes cosy, family-friendly mobile games. Home of Dünya Sofrası.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Makfun Games · Dünya Sofrası</title>
+<meta name="description" content="Makfun Games: cosy, family-friendly mobile games. Dünya Sofrası: cook real dishes from Türkiye, Italy and Japan. Coming soon to iOS and Android.">
+<meta name="theme-color" content="#17110d">
+<meta property="og:title" content="Dünya Sofrası · Makfun Games">
+<meta property="og:description" content="Cook real dishes from Türkiye, Italy and Japan and take on every city's master chef.">
+<meta property="og:image" content="https://makfungames.github.io/img/hero.jpg">
+<meta property="og:url" content="https://makfungames.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<script src="/site.js" defer></script>
 </head>
 <body>
-<header>
-  <h1>Makfun Games</h1>
-  <p>Cosy mobile games from Türkiye · Türkiye'den sıcak mobil oyunlar</p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="dot">M</span>Makfun Games</a>
+    <nav>
+      <a href="#game" data-i18n="nav_game">Oyun</a>
+      <a href="#trailers" data-i18n="nav_videos">Videolar</a>
+      <a href="#studio" data-i18n="nav_studio">Stüdyo</a>
+      <a href="/dunya-sofrasi/support.html" data-i18n="nav_support">Destek</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="tr">TR</button><button data-lang="en">EN</button><button data-lang="it">IT</button><button data-lang="ja">JA</button>
+    </div>
+  </div>
 </header>
+
 <main>
-  <div class="card">
-    <h2>🍲 Dünya Sofrası</h2>
-    <p>Cook real dishes from Türkiye, Italy and Japan, serve your customers and win the masters' cooking duels.<br>
-    <span class="muted">Türkiye, İtalya ve Japonya'nın gerçek yemeklerini pişir, müşterilerine servis et, ustalarla düelloları kazan.</span></p>
-    <p class="links">
-      <a href="/dunya-sofrasi/support.html">Support / Destek</a>
-      <a href="/dunya-sofrasi/privacy.html">Privacy Policy / Gizlilik</a>
-      <a href="/dunya-sofrasi/privacy.html#terms-en">Terms of Use / Kullanım Koşulları</a>
-    </p>
+  <section class="hero" id="game">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" data-i18n="eyebrow">Yakında · iOS ve Android</span>
+        <h1 data-i18n-html="hero_title">Dünyayı <span>sofrana</span> getir.</h1>
+        <p class="lead" data-i18n="hero_lead"></p>
+        <div class="cta">
+          <a class="btn primary" href="#trailers">▶ <span data-i18n="cta_videos">Fragmanları izle</span></a>
+          <a class="btn ghost" href="/dunya-sofrasi/support.html" data-i18n="cta_support">Destek</a>
+        </div>
+        <div class="store" aria-label="Stores">
+          <span><small data-i18n="store_soon">Yakında</small><b data-i18n="store_apple">App Store</b></span>
+          <span><small data-i18n="store_soon">Yakında</small><b data-i18n="store_google">Google Play</b></span>
+        </div>
+      </div>
+      <div class="phone">
+        <img src="/img/hero.jpg" alt="Dünya Sofrası">
+        <img class="icon" src="/img/icon-256.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>120</b><span data-i18n="stat_levels">bölüm</span></div>
+      <div class="stat"><b>3</b><span data-i18n="stat_countries">ülke mutfağı</span></div>
+      <div class="stat"><b>33</b><span data-i18n="stat_recipes">gerçek tarif</span></div>
+      <div class="stat"><b>4</b><span data-i18n="stat_langs">dil, seslendirmeli</span></div>
+    </div>
   </div>
-  <div class="card">
-    <h2>Contact / İletişim</h2>
-    <p><a href="mailto:makfungames@gmail.com">makfungames@gmail.com</a></p>
-  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="head"><h2 data-i18n="feat_head"></h2><p data-i18n="feat_sub"></p></div>
+      <div class="features">
+        <div class="feature"><div class="emoji">🍲</div><h3 data-i18n="f1_t"></h3><p data-i18n="f1_p"></p></div>
+        <div class="feature"><div class="emoji">⚔️</div><h3 data-i18n="f2_t"></h3><p data-i18n="f2_p"></p></div>
+        <div class="feature"><div class="emoji">🏠</div><h3 data-i18n="f3_t"></h3><p data-i18n="f3_p"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="trailers">
+    <div class="wrap">
+      <div class="head"><h2 data-i18n="vid_head"></h2><p data-i18n="vid_sub"></p></div>
+      <div class="tabs" id="video-tabs" role="tablist">
+        <button data-filter="all" data-i18n="vid_all">Tümü</button>
+        <button data-filter="tr" data-i18n="vid_tr">Türkçe</button>
+        <button data-filter="en" data-i18n="vid_en">English</button>
+      </div>
+      <div class="videos" id="videos"></div>
+      <p class="vnote" data-i18n="vid_note"></p>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap">
+      <div class="head"><h2 data-i18n="studio_head">Makfun Games</h2><p data-i18n="studio_sub"></p></div>
+      <div class="studio">
+        <div class="panel"><h3 data-i18n="studio_t"></h3><p data-i18n="studio_p"></p></div>
+        <div class="panel">
+          <h3 data-i18n="contact_t"></h3>
+          <p data-i18n="contact_p"></p>
+          <p><a class="btn primary" href="mailto:makfungames@gmail.com">✉ makfungames@gmail.com</a></p>
+          <ul>
+            <li><a href="/dunya-sofrasi/support.html" data-i18n="contact_l1"></a></li>
+            <li><a href="/dunya-sofrasi/privacy.html" data-policy="privacy" data-i18n="contact_l2"></a></li>
+            <li><a href="/dunya-sofrasi/privacy.html#terms-en" data-policy="terms" data-i18n="contact_l3"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>© Makfun Games</footer>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Makfun Games · <span data-i18n="rights"></span></span>
+    <nav>
+      <a href="/dunya-sofrasi/support.html" data-i18n="foot_support">Destek</a>
+      <a href="/dunya-sofrasi/privacy.html" data-policy="privacy" data-i18n="foot_privacy">Gizlilik</a>
+      <a href="/dunya-sofrasi/privacy.html#terms-en" data-policy="terms" data-i18n="foot_terms">Kullanım Koşulları</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
